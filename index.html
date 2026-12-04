@@ -35,7 +35,7 @@
                     <li><a href="#services">Услуги</a></li>
                     <li><a href="#skills">Навыки и опыт</a></li>
                 </ul>
-                <a href="#" class="btn btn-primary">Let's Talk <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#footer" class="btn btn-primary">Контакты<i class="fa-solid fa-arrow-right"></i></a>
             </nav>
 
             <div class="hero-content">
@@ -45,30 +45,22 @@
                     <h2 class="subtitle">Веб разработчик</h2>
                     <p class="description">Делаю сайты, которые помогают людям комфортно работать и развиваться</p>
 
-                    <div class="hero-buttons">
+                    <!-- <div class="hero-buttons">
                         <a href="#" class="btn btn-primary">View My Work <i class="fa-solid fa-arrow-right"></i></a>
                         <a href="#" class="btn btn-video"><i class="fa-regular fa-circle-play"></i> Watch
                             Introduction</a>
-                    </div>
+                    </div> -->
 
                     <div class="hero-footer">
-                        <span class="availability">AVAILABLE FOR FREELANCE</span>
+                        <span class="availability">СВЯЗАТЬСЯ СО МНОЙ</span>
                         <div class="socials">
-                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-                            <a href="#"><i class="fa-brands fa-telegram"></i></a>
-                            <a href="#"><i class="fa-brands fa-vk"></i></a>
-                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
-
+                            <a href="#" target="_blank" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                            <a href="https://vk.ru/as_fillippov"><i class="fa-brands fa-vk"></i></a>
                         </div>
                     </div>
                 </div>
                 <div class="hero-image">
-                    <img src="hero.png" alt="Rohan Sharma">
-                    <div class="experience-badge">
-                        <i class="fa-regular fa-star"></i>
-                        <span class="number">5+ Years</span>
-                        <span class="text">Experience<br>Designing Digital Products</span>
-                    </div>
+                    <img src="hero.png" alt="Alex">
                 </div>
             </div>
         </div>
@@ -166,9 +158,9 @@
         <div class="container skills-grid">
             <div class="skills-text">
                 <span class="section-tag">НАВЫКИ И ОПЫТ</span>
-                <h2 class="section-title">Интсрументы &<br>Навыки</h2>
+                <h2 class="section-title">Интсрументы и<br>Навыки</h2>
                 <p class="section-text">Обладаю всеми необходимыми навыками для создания полноценного сайта.</p>
-                <a href="#" class="btn btn-outline">Download Resume <i class="fa-solid fa-download"></i></a>
+                <!-- <a href="#" class="btn btn-outline">Download Resume <i class="fa-solid fa-download"></i></a> -->
             </div>
             <div class="skills-cards">
                 <div class="skill-card">
@@ -318,7 +310,7 @@
     </section>
 
     <!-- FOOTER -->
-    <footer class="footer">
+    <footer class="footer" id="footer">
         <div class="container footer-grid">
             <div class="footer-brand">
                 <div class="logo">
@@ -345,18 +337,17 @@
                     <li><i class="fa-regular fa-envelope"></i><span
                             class="footer-contact-text">as.filippov.web@gmail.com</span></li>
                     <li><i class="fa-solid fa-phone"></i><a class="footer-contact-text" id="phone-link"
-                            href="tel:+70000000000">+7 (000) 000-00-00</a></li>
-                    <li><i class="fa-solid fa-location-dot"></i><span class="footer-contact-text">Mumbai, India</span>
+                            href="tel:+9049686602">+7 (000) 00-00-00</a></li>
+                    <li><i class="fa-solid fa-location-dot"></i><span class="footer-contact-text">Россия, Кемеровская
+                            обл</span>
                     </li>
                 </ul>
             </div>
             <div class="footer-socials">
                 <h4 class="footer-nav-title">Контакты</h4>
                 <div class="socials">
-                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-                    <a href="#"><i class="fa-brands fa-behance"></i></a>
-                    <a href="#"><i class="fa-brands fa-dribbble"></i></a>
-                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" target="_blank" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="https://vk.ru/as_fillippov"><i class="fa-brands fa-vk"></i></a>
                 </div>
             </div>
         </div>
@@ -368,7 +359,7 @@
 </body>
 
 <script>
-    const phoneParts = ['+7', '999', '123', '45', '67'];
+    const phoneParts = ['+7', '904', '968', '66', '02'];
     const fullPhone = phoneParts.join('');
     const link = document.getElementById('phone-link');
     link.href = 'tel:' + fullPhone;

@@ -515,6 +515,10 @@ SERVICES SECTION
     padding: 3rem;
     border-radius: 1.5rem;
     transition: transform 0.3s, box-shadow 0.3s;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
 /* .service-card:hover {
@@ -541,9 +545,10 @@ SERVICES SECTION
 }
 
 .service-card p {
-    font-size: 1.7rem;
+    font-size: 1.6rem;
     color: var(--color-text-light);
     line-height: 1.6;
+    margin-bottom: 2rem;
 }
 
 
